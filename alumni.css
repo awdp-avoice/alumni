@@ -1,0 +1,10 @@
+/* What the alumni page adds to the site's own style.css and apply.css. */
+.al-rows .wrap { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); gap: 24px clamp(32px, 5vw, 88px); }
+.al-rows .px__item:first-child { padding-top: 6px; } .al-rows .px__item:last-child { border-bottom: 0; }
+.al-rows .px__item h3 { margin: 0; font: 700 17px/1.45 var(--f-d); letter-spacing: 0; } .al-rows .px__item p { font-size: 17px; line-height: 1.6; }
+.al-note { margin: -12px 0 28px; } .al-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); } .al-go { margin-top: 32px; justify-content: flex-start; }
+.al-org { padding-top: 0; } .al-org .ap-h2 { font-size: clamp(24px, 2vw, 30px); margin-bottom: 14px; } .al-org .ap-note + .ap-note { margin-top: 12px; }
+html[lang="zh-CN"] .al-rows .px__item h3 { font-family: var(--f-zh-s); }
+@media (max-width: 960px) { .al-rows .wrap { grid-template-columns: 1fr; } .al-rows .ap-h2 { margin-bottom: 6px; } .al-steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .al-steps { grid-template-columns: 1fr; } }
+.al-nb { white-space: nowrap; }
